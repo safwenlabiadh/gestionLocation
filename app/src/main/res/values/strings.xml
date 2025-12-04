@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">GestionLocation1</string>
+
+    <!-- Espace Locateur -->
+    <string name="hello">Bonjour,</string>
+    <string name="manage_categories">Gérez vos Catégories</string>
+    <string name="profile_desc">Profil</string>
+    <string name="total_categories">Catégories totales</string>
+    <string name="active_categories">Catégories actives</string>
+    <string name="last_added">Dernière ajout</string>
+    <string name="my_categories">Mes Catégories</string>
+    <string name="quick_actions">Actions rapides</string>
+    <string name="new_category">Nouvelle catégorie</string>
+    <string name="manage_cats_btn">Gérer catégories</string>
+    <string name="zero">0</string>
+    <string name="dash">-</string>
+
+    <!-- Item Category -->
+    <string name="action_add">Ajouter</string>
+    <string name="action_edit">Modifier</string>
+    <string name="action_delete">Supprimer</string>
+
+    <!-- Add Location Activity -->
+    <string name="hint_title">Titre de la location</string>
+    <string name="hint_description">Description</string>
+    <string name="hint_address">Adresse complète</string>
+    <string name="hint_type">Type de bien</string>
+    <string name="hint_price">Prix de location mensuel</string>
+    <string name="hint_status">État du bien</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_submit_add">Ajouter</string>
+</resources>
